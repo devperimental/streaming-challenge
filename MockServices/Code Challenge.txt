@@ -1,0 +1,100 @@
+Create me a github readme file in markdown format for a project that delivers a Shelf Service for a Netflix style streaming app based on the following requirements.
+
+The Shelf Service will be implemented as a .NET Core Web Api and will provide the following capabilities
+
+1 Fetches layout configuration from a Layout Service
+2 Retrieves data from appropriate downstream services based on the configured datasource type in
+each shelf.
+3 Enriches Show IDs with metadata from a Video Library Service
+4 Retrieve Complete shelves data for frontend rendering
+
+Service List
+1 A Layout Service
+
+This returns layout configuration that is composed of two sections known as shelfs																		
+1.1 Header Shelfs that display the first item from a data source
+1.2 Show Shelfs that display a list of show tiles with configurable maxItems
+	
+Each shelf has a datasourceType property which defines where should the shows be retrieved from:						
+If the DataSourceType is TrendingNow: The list of trending shows is pulled from Recommendations Engine Service
+If the DataSourceType is ContinuePlaying: The list will be populated from the User History Service with the customer user_id
+
+Content editors can add & remove shelves and link them to any of the available data sources.
+
+2 A User History Service
+
+This returns the user's watch history with progress tracking.
+
+3 A Recommendations Engine Service
+Provides a list of shows that are currently trending
+
+4 A Video Library Service
+Returns show metadata based on the following attributes (title, genre, duration, rating, description, thumbnail, year).
+
+In the markdown page include sections for the following items
+
+Application Design:
+Provide considerations to maaximise availability, minimize response times, resilience to outages, support for multiple calling applications whether web, mobile or TV.  Include recommendations for service discovery to decouple the shelf service from the downstream services
+
+Infrastructure Design:
+Propose an infrastrucure asusming the use of AWS, VPC and Lambda to be deployed using CDK
+
+Testing:
+Include section for unit tests using nunit, integration test using playwright, load testing using k6 and penetration testing using appropriate tools&mdash
+ 
+Observability and Monitoring:
+Assume the use of structured logging, cloudwatch, alarms and considerations for IT operations
+  
+Security:
+Cover security concerns for the application regarding confidentiality, integrity and availability
+
+DevOps:
+Assume the use of Github Actions for Continous delivery using Trunk based deployment based on pull requests
+
+Performance Monitoring
+Suggest strategies for monitoring and alerting where API performance falls below certain thresholds
+
+
+update for dotnet 8, 
+
+create repo
+create github actions
+
+https://medium.com/@ujjawalpoudel/how-netflix-handles-sudden-load-spikes-in-the-cloud-what-i-learned-f058a4d80af3
+
+sample unit test using moq
+sample retry using polly
+simulate traffic spikes
+CloudWatch metric
+
+Critical — Video playback must work
+Degraded — Reduced personalization
+Bulk — Batch jobs can wait
+Best Effort — Nice-to-have stuff only if resources allow
+
+https://newsletter.enginuity.software/p/how-netflix-streams-terabytes-per-second
+The scalability of Open Connect is achieved via:
+
+Horizontal Scaling 📈: Adding more servers across various locations to handle increased load.
+
+Efficient Caching 🗂️: Storing frequently accessed content at edge servers to reduce redundant data transfer.
+
+Proactive Monitoring ✅: Constantly monitoring network performance to identify and mitigate bottlenecks in real-time.
+
+
+
+Think Harder
+
+To Do 
+
+Create Readme
+Create solution in src/code
+	create web api project with basic di
+	
+Create infra in cdk
+	Create infra for web api into a function url
+Create devops in .github
+	--> Create a pr build
+	--> create a main
+
+

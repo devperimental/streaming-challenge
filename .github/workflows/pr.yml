@@ -1,0 +1,36 @@
+name: Pull Request Action
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+env:
+  src-dir: ./src/code
+  cdk-dir: ./cdk
+  coverage-threshold: 50
+  cdk_action: deploy
+  service_key: shelf-api
+  target_environment: dev
+  aspnet_environment: Development
+  run_number: ${{ github.run_number}}
+
+concurrency: pr-${{ github.ref}}
+jobs:
+  dotnetBuild:
+    name: Build and Test
+    runs-on: ubuntu-latest
+    environment: dev
+    timeout-minutes: 20
+    steps:
+      - name: Checkout action
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Setup dotnet
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.x'    
+
+      - name: Install dependancies
+        run: dotnet restore ${{env.src-dir}}
+
+      

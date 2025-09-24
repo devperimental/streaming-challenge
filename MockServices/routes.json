@@ -1,0 +1,6 @@
+{
+  "/layout/api/page/:page": "/layouts/?page=:page",
+  "/userHistory/api/users/:userId": "/userHistory?userId=:userId",
+  "/recommendations/api/trending": "/recommendationsTrending",
+  "/shows/api/shows/:id": "/shows/:id"
+}

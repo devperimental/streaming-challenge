@@ -1,0 +1,375 @@
+{
+  "layouts": {
+    "page": "home",
+    "title": "Home Page",
+    "layout": [
+      {
+        "id": "5467",
+        "type": "HeaderShelf",
+        "datasourceType": "TrendingNow"
+      },
+      {
+        "id": "1290",
+        "type": "ShowsShelf",
+        "title": "Trending Now",
+        "maxItems": 10,
+        "datasourceType": "TrendingNow"
+      },
+      {
+        "id": "3498",
+        "type": "ShowsShelf",
+        "title": "Continue Watching",
+        "maxItems": 10,
+        "datasourceType": "ContinuePlaying"
+      }
+    ]
+  },
+  "userHistory": [
+    {
+      "userId": "user123",
+      "watchHistory": [
+        {
+          "showId": "show001",
+          "watchedAt": "2024-01-15T20:30:00Z",
+          "progress": 145
+        },
+        {
+          "showId": "show002",
+          "watchedAt": "2024-01-14T19:15:00Z",
+          "progress": 357
+        },
+        {
+          "showId": "show003",
+          "watchedAt": "2024-01-13T21:45:00Z",
+          "progress": 985
+        }
+      ]
+    },
+    {
+      "userId": "user456",
+      "watchHistory": [
+        {
+          "showId": "show004",
+          "watchedAt": "2024-01-15T18:20:00Z",
+          "progress": 247
+        }
+      ]
+    }
+  ],
+  "recommendationsTrending": [
+    "show009",
+    "show016",
+    "show003",
+    "show020",
+    "show007",
+    "show014",
+    "show001",
+    "show025",
+    "show011",
+    "show018",
+    "show005",
+    "show022"
+  ],
+  "shows": [
+    {
+      "id": "show001",
+      "title": "The Great Adventure",
+      "genre": "Drama",
+      "duration": 3600,
+      "rating": "PG-13",
+      "description": "An epic journey of discovery and friendship",
+      "thumbnailUrl": "https://example.com/thumbnails/show001.jpg",
+      "playbackUrl": "https://example.com/videos/show001.mp4",
+      "backgroundImage": "https://example.com/backgrounds/show001.jpg",
+      "releaseYear": 2023
+    },
+    {
+      "id": "show002",
+      "title": "Mystery Island",
+      "genre": "Thriller",
+      "duration": 2700,
+      "rating": "R",
+      "description": "A thrilling mystery set on a remote island",
+      "thumbnailUrl": "https://example.com/thumbnails/show002.jpg",
+      "playbackUrl": "https://example.com/videos/show002.mp4",
+      "backgroundImage": "https://example.com/backgrounds/show002.jpg",
+      "releaseYear": 2024
+    },
+    {
+      "id": "show003",
+      "title": "Comedy Central",
+      "genre": "Comedy",
+      "duration": 1800,
+      "rating": "PG",
+      "description": "Hilarious comedy series that will make you laugh",
+      "thumbnailUrl": "https://example.com/thumbnails/show003.jpg",
+      "playbackUrl": "https://example.com/videos/show003.mp4",
+      "backgroundImage": "https://example.com/backgrounds/show003.jpg",
+      "releaseYear": 2023
+    },
+    {
+      "id": "show004",
+      "title": "Space Odyssey",
+      "genre": "Sci-Fi",
+      "duration": 4200,
+      "rating": "PG-13",
+      "description": "A journey through the cosmos",
+      "thumbnailUrl": "https://example.com/thumbnails/show004.jpg",
+      "playbackUrl": "https://example.com/videos/show004.mp4",
+      "backgroundImage": "https://example.com/backgrounds/show004.jpg",
+      "releaseYear": 2024
+    },
+    {
+      "id": "show005",
+      "title": "Historical Chronicles",
+      "genre": "Documentary",
+      "duration": 3000,
+      "rating": "G",
+      "description": "Exploring the depths of human history",
+      "thumbnailUrl": "https://example.com/thumbnails/show005.jpg",
+      "playbackUrl": "https://example.com/videos/show005.mp4",
+      "backgroundImage": "https://example.com/backgrounds/show005.jpg",
+      "releaseYear": 2023
+    },
+    {
+      "id": "show006",
+      "title": "Ocean Depths",
+      "genre": "Nature",
+      "duration": 2400,
+      "rating": "G",
+      "description": "Dive into the mysteries of the deep ocean",
+      "thumbnailUrl": "https://example.com/thumbnails/show006.jpg",
+      "playbackUrl": "https://example.com/videos/show006.mp4",
+      "backgroundImage": "https://example.com/backgrounds/show006.jpg",
+      "releaseYear": 2024
+    },
+    {
+      "id": "show007",
+      "title": "Urban Legends",
+      "genre": "Horror",
+      "duration": 3300,
+      "rating": "R",
+      "description": "Spine-chilling tales from the city",
+      "thumbnailUrl": "https://example.com/thumbnails/show007.jpg",
+      "playbackUrl": "https://example.com/videos/show007.mp4",
+      "backgroundImage": "https://example.com/backgrounds/show007.jpg",
+      "releaseYear": 2023
+    },
+    {
+      "id": "show008",
+      "title": "Cooking Masters",
+      "genre": "Reality",
+      "duration": 2700,
+      "rating": "PG",
+      "description": "Top chefs compete in culinary challenges",
+      "thumbnailUrl": "https://example.com/thumbnails/show008.jpg",
+      "playbackUrl": "https://example.com/videos/show008.mp4",
+      "backgroundImage": "https://example.com/backgrounds/show008.jpg",
+      "releaseYear": 2024
+    },
+    {
+      "id": "show009",
+      "title": "Future Tech",
+      "genre": "Sci-Fi",
+      "duration": 3900,
+      "rating": "PG-13",
+      "description": "Technology that will change the world",
+      "thumbnailUrl": "https://example.com/thumbnails/show009.jpg",
+      "playbackUrl": "https://example.com/videos/show009.mp4",
+      "backgroundImage": "https://example.com/backgrounds/show009.jpg",
+      "releaseYear": 2024
+    },
+    {
+      "id": "show010",
+      "title": "Wild Safari",
+      "genre": "Nature",
+      "duration": 2800,
+      "rating": "G",
+      "description": "Journey through African wildlife",
+      "thumbnailUrl": "https://example.com/thumbnails/show010.jpg",
+      "playbackUrl": "https://example.com/videos/show010.mp4",
+      "backgroundImage": "https://example.com/backgrounds/show010.jpg",
+      "releaseYear": 2023
+    },
+    {
+      "id": "show011",
+      "title": "Crime Scene",
+      "genre": "Crime",
+      "duration": 3600,
+      "rating": "R",
+      "description": "Detectives solve complex murder cases",
+      "thumbnailUrl": "https://example.com/thumbnails/show011.jpg",
+      "playbackUrl": "https://example.com/videos/show011.mp4",
+      "backgroundImage": "https://example.com/backgrounds/show011.jpg",
+      "releaseYear": 2024
+    },
+    {
+      "id": "show012",
+      "title": "Laugh Track",
+      "genre": "Comedy",
+      "duration": 1500,
+      "rating": "PG",
+      "description": "Stand-up comedy at its finest",
+      "thumbnailUrl": "https://example.com/thumbnails/show012.jpg",
+      "playbackUrl": "https://example.com/videos/show012.mp4",
+      "backgroundImage": "https://example.com/backgrounds/show012.jpg",
+      "releaseYear": 2023
+    },
+    {
+      "id": "show013",
+      "title": "Mountain Peaks",
+      "genre": "Adventure",
+      "duration": 4500,
+      "rating": "PG-13",
+      "description": "Extreme mountain climbing expeditions",
+      "thumbnailUrl": "https://example.com/thumbnails/show013.jpg",
+      "playbackUrl": "https://example.com/videos/show013.mp4",
+      "backgroundImage": "https://example.com/backgrounds/show013.jpg",
+      "releaseYear": 2024
+    },
+    {
+      "id": "show014",
+      "title": "Art Revolution",
+      "genre": "Documentary",
+      "duration": 3200,
+      "rating": "G",
+      "description": "How art movements changed society",
+      "thumbnailUrl": "https://example.com/thumbnails/show014.jpg",
+      "playbackUrl": "https://example.com/videos/show014.mp4",
+      "backgroundImage": "https://example.com/backgrounds/show014.jpg",
+      "releaseYear": 2023
+    },
+    {
+      "id": "show015",
+      "title": "Sports Heroes",
+      "genre": "Sports",
+      "duration": 2900,
+      "rating": "PG",
+      "description": "Legendary athletes and their stories",
+      "thumbnailUrl": "https://example.com/thumbnails/show015.jpg",
+      "playbackUrl": "https://example.com/videos/show015.mp4",
+      "backgroundImage": "https://example.com/backgrounds/show015.jpg",
+      "releaseYear": 2024
+    },
+    {
+      "id": "show016",
+      "title": "Time Travelers",
+      "genre": "Sci-Fi",
+      "duration": 4200,
+      "rating": "PG-13",
+      "description": "Adventures across different time periods",
+      "thumbnailUrl": "https://example.com/thumbnails/show016.jpg",
+      "playbackUrl": "https://example.com/videos/show016.mp4",
+      "backgroundImage": "https://example.com/backgrounds/show016.jpg",
+      "releaseYear": 2024
+    },
+    {
+      "id": "show017",
+      "title": "Family Bonds",
+      "genre": "Drama",
+      "duration": 3300,
+      "rating": "PG",
+      "description": "Heartwarming stories of family connections",
+      "thumbnailUrl": "https://example.com/thumbnails/show017.jpg",
+      "playbackUrl": "https://example.com/videos/show017.mp4",
+      "backgroundImage": "https://example.com/backgrounds/show017.jpg",
+      "releaseYear": 2023
+    },
+    {
+      "id": "show018",
+      "title": "Dance Revolution",
+      "genre": "Reality",
+      "duration": 2400,
+      "rating": "PG",
+      "description": "Dancers compete for the ultimate prize",
+      "thumbnailUrl": "https://example.com/thumbnails/show018.jpg",
+      "playbackUrl": "https://example.com/videos/show018.mp4",
+      "backgroundImage": "https://example.com/backgrounds/show018.jpg",
+      "releaseYear": 2024
+    },
+    {
+      "id": "show019",
+      "title": "Ancient Mysteries",
+      "genre": "Documentary",
+      "duration": 3600,
+      "rating": "G",
+      "description": "Unsolved puzzles from ancient civilizations",
+      "thumbnailUrl": "https://example.com/thumbnails/show019.jpg",
+      "playbackUrl": "https://example.com/videos/show019.mp4",
+      "backgroundImage": "https://example.com/backgrounds/show019.jpg",
+      "releaseYear": 2023
+    },
+    {
+      "id": "show020",
+      "title": "Robot Wars",
+      "genre": "Action",
+      "duration": 4800,
+      "rating": "PG-13",
+      "description": "Humans vs machines in epic battles",
+      "thumbnailUrl": "https://example.com/thumbnails/show020.jpg",
+      "playbackUrl": "https://example.com/videos/show020.mp4",
+      "backgroundImage": "https://example.com/backgrounds/show020.jpg",
+      "releaseYear": 2024
+    },
+    {
+      "id": "show021",
+      "title": "Love Stories",
+      "genre": "Romance",
+      "duration": 2700,
+      "rating": "PG-13",
+      "description": "Tales of love across different cultures",
+      "thumbnailUrl": "https://example.com/thumbnails/show021.jpg",
+      "playbackUrl": "https://example.com/videos/show021.mp4",
+      "backgroundImage": "https://example.com/backgrounds/show021.jpg",
+      "releaseYear": 2023
+    },
+    {
+      "id": "show022",
+      "title": "Street Food",
+      "genre": "Food",
+      "duration": 2100,
+      "rating": "G",
+      "description": "Exploring global street food culture",
+      "thumbnailUrl": "https://example.com/thumbnails/show022.jpg",
+      "playbackUrl": "https://example.com/videos/show022.mp4",
+      "backgroundImage": "https://example.com/backgrounds/show022.jpg",
+      "releaseYear": 2024
+    },
+    {
+      "id": "show023",
+      "title": "Ghost Stories",
+      "genre": "Horror",
+      "duration": 3000,
+      "rating": "R",
+      "description": "Supernatural encounters and haunted places",
+      "thumbnailUrl": "https://example.com/thumbnails/show023.jpg",
+      "playbackUrl": "https://example.com/videos/show023.mp4",
+      "backgroundImage": "https://example.com/backgrounds/show023.jpg",
+      "releaseYear": 2023
+    },
+    {
+      "id": "show024",
+      "title": "Music Legends",
+      "genre": "Music",
+      "duration": 3300,
+      "rating": "PG",
+      "description": "Biographies of iconic musicians",
+      "thumbnailUrl": "https://example.com/thumbnails/show024.jpg",
+      "playbackUrl": "https://example.com/videos/show024.mp4",
+      "backgroundImage": "https://example.com/backgrounds/show024.jpg",
+      "releaseYear": 2024
+    },
+    {
+      "id": "show025",
+      "title": "Space Station",
+      "genre": "Sci-Fi",
+      "duration": 4500,
+      "rating": "PG-13",
+      "description": "Life aboard an international space station",
+      "thumbnailUrl": "https://example.com/thumbnails/show025.jpg",
+      "playbackUrl": "https://example.com/videos/show025.mp4",
+      "backgroundImage": "https://example.com/backgrounds/show025.jpg",
+      "releaseYear": 2024
+    }
+  ]
+}
